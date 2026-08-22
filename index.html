@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="intro">  
+         <h1 id="hello">Hello there!</h1>
+    <h2 id="quest">Do you think you're smart?</h2>
+    <h3 id="findout">let's find out!</h3>
+    </div>
+     <div id="level">
+        <p> choose a level</p>
+         <button onclick="start('easy')">Easy</button>
+        <button onclick="start('medium')">Medium</button>
+        <button onclick="start('hard')">Hard</button>
+     </div>
+     <div id="game" style="display: none;">
+        <h2 id="question"></h2>
+        <div id="options"></div>
+     </div>
+    </div>
+       
+
+    <h2 id="question"></h2> <!-- FIXED -->
+    <div id="options"></div> <!-- FIXED -->
+
+    <script src="script.js"></script>
+</body>
+</html>

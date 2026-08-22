@@ -1,0 +1,64 @@
+
+ #hello {
+    text-align: center; /* note: center, not centre */
+}
+h2{
+    text-align: center;
+}
+h3{
+    text-align: center;
+}
+#options{
+    text-align: center;
+}
+#level{
+    text-align:center;
+}
+#question{
+    text-align:center;
+}
+body {
+    background-image: url('background.jfif'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+    backdrop-filter: blur(2px);
+    display: flex;            /* turn on centering */
+    justify-content: center;  /* center left-right */
+    align-items: center;      /* center top-bottom */
+    min-height: 100vh;        /* make body full screen height */
+    margin: 0;
+    color: white;
+    font-family: Arial, sans-serif; /* remove white border */
+}
+.container {
+    background: rgba(0, 0, 0, 0.6); /* black glass */
+    padding: 50px;
+    border-radius: 20px;      /* round corners */
+    backdrop-filter: blur(8px); /* blur the stars behind */
+    text-align: center;       /* center text inside box */
+    color: white;
+    max-width: 600px;
+}
+.options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+    gap: 15px; /* space between buttons */
+    margin-top: 20px;
+    justify-items: center; /* centers each button in its cell */
+}
+.options-grid button {
+    width: 200px; /* all buttons same size */
+    padding: 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.9);
+    transition: 0.3s; /* smooth hover */
+}
+.options-grid button:hover {
+    background: white;
+    transform: scale(1.05); /* grows a little on hover */
+}
